@@ -1,0 +1,7 @@
+name = "saibhumi-pg"
+main = "src/index.js"
+compatibility_date = "2026-12-30"
+
+[[kv_namespaces]]
+binding = "PG-SAI"
+id = "aaa098888c25468d8549748eb0bf74cf"
