@@ -835,8 +835,8 @@ if (new URLSearchParams(window.location.search).get("admin") === "1") { document
     right: 20px;
     width: 350px;
     max-width: 90vw;
-    height: 500px;
-    max-height: 75vh;
+    height: 550px;
+    max-height: 80vh;
     background: #ffffff;
     border-radius: 12px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
@@ -866,12 +866,12 @@ if (new URLSearchParams(window.location.search).get("admin") === "1") { document
     line-height: 1;
   }
 
-  #ai-chat-frame {
-    width: 100%;
-    height: 100%;
-    border: none;
-  }
-</style>
+#ai-chat-frame {
+  width: 100%;
+  flex: 1;          /* Fills only the remaining space below the header */
+  border: none;
+  display: block;
+}
 
 <!-- The Floating Button -->
 <button id="ai-chat-btn" onclick="toggleAIChat()">
